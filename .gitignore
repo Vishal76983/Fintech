@@ -1,0 +1,29 @@
+# Security & Environment
+.env
+.env.example
+
+# Python cache & artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.coverage
+htmlcov/
+venv/
+ENV/
+env/
+
+# IDEs and editors
+.vscode/
+.idea/
+.project
+.settings/
+*.sublime-workspace
+
+# System Files
+.DS_Store
+Thumbs.db
+
+# Project-specific AI artifacts
+.gemini/
